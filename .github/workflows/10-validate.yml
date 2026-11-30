@@ -27,7 +27,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - uses: cachix/install-nix-action@v31
+      - uses: cachix/install-nix-action@v32
 
       # Keeps the Nix store between runs: Spinel, raylib, GLFW, the gems.
       - uses: nix-community/cache-nix-action@v7
